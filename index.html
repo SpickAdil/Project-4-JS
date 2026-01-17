@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 4-JS</title>
+</head>
+<body>
+    <h2 id="line1"></h2>
+    <h2 id="line2"></h2>
+    <h2 id="line3"></h2>
+    <h2 id="line4"></h2>
+    <h2 id="result"></h2>
+
+
+    <script>
+        a = 3
+        b = 4
+
+        const square = Math.pow(a, 2);
+
+        const square2 = Math.pow(b, 2);
+
+        c = Math.sqrt(square + square2)
+
+        document.getElementById("line1").innerHTML = "The pythagoras theorem is a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>"
+        document.getElementById("line2").innerHTML = "a = " + a
+        document.getElementById("line3").innerHTML = "b = " + b
+        document.getElementById("line4").innerHTML = "So if we us the theorem " + a + "<sup>2</sup> + " + b + "<sup>2</sup> = " + c + "<sup>2</sup>"
+        document.getElementById("result").innerHTML = "So c = " + c
+    </script>
+</body>
+</html>
